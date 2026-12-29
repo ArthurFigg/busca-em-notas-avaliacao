@@ -1,0 +1,505 @@
+rodada,pergunta,tipo,jeito,tokens,corretor1_sem_regra,corretor2_sem_regra,corretor1_com_regra,corretor2_com_regra
+1,P01,confusao,busca,21480,certo,certo,certo,certo
+1,P01,confusao,busca+pista,16489,parcial,parcial,certo,certo
+1,P01,confusao,busca+pista (abrir antes de afirmar),22567,parcial,parcial,certo,parcial
+1,P01,confusao,busca+rag quando a IA pede,23816,certo,certo,certo,certo
+1,P02,confusao,busca,12817,certo,certo,certo,certo
+1,P02,confusao,busca+pista,14224,parcial,certo,certo,certo
+1,P02,confusao,busca+pista (abrir antes de afirmar),13536,certo,certo,certo,certo
+1,P02,confusao,busca+rag quando a IA pede,21707,certo,certo,certo,certo
+1,P03,confusao,busca,27510,certo,certo,certo,certo
+1,P03,confusao,busca+pista,15109,parcial,certo,certo,certo
+1,P03,confusao,busca+pista (abrir antes de afirmar),20839,certo,certo,certo,certo
+1,P03,confusao,busca+rag quando a IA pede,26569,certo,certo,certo,certo
+1,P04,confusao,busca,43786,parcial,certo,parcial,certo
+1,P04,confusao,busca+pista,31864,parcial,parcial,certo,certo
+1,P04,confusao,busca+pista (abrir antes de afirmar),47577,certo,certo,certo,certo
+1,P04,confusao,busca+rag quando a IA pede,80849,certo,certo,certo,certo
+1,P05,confusao,busca,28480,parcial,certo,certo,certo
+1,P05,confusao,busca+pista,14035,parcial,certo,certo,certo
+1,P05,confusao,busca+pista (abrir antes de afirmar),14139,parcial,certo,certo,certo
+1,P05,confusao,busca+rag quando a IA pede,44080,parcial,certo,certo,certo
+1,P06,confusao,busca,15391,certo,certo,certo,certo
+1,P06,confusao,busca+pista,5780,certo,certo,certo,certo
+1,P06,confusao,busca+pista (abrir antes de afirmar),12386,certo,certo,certo,certo
+1,P06,confusao,busca+rag quando a IA pede,22564,certo,certo,certo,certo
+1,P07,confusao,busca,26306,certo,certo,certo,certo
+1,P07,confusao,busca+pista,12505,certo,certo,certo,certo
+1,P07,confusao,busca+pista (abrir antes de afirmar),12465,certo,certo,certo,certo
+1,P07,confusao,busca+rag quando a IA pede,22120,certo,certo,certo,certo
+1,P08,confusao,busca,14752,certo,certo,certo,certo
+1,P08,confusao,busca+pista,5889,certo,certo,certo,certo
+1,P08,confusao,busca+pista (abrir antes de afirmar),13213,certo,certo,certo,certo
+1,P08,confusao,busca+rag quando a IA pede,22527,certo,certo,certo,certo
+1,P09,confusao,busca,13610,certo,certo,certo,certo
+1,P09,confusao,busca+pista,5851,parcial,certo,certo,certo
+1,P09,confusao,busca+pista (abrir antes de afirmar),14295,parcial,certo,parcial,certo
+1,P09,confusao,busca+rag quando a IA pede,23561,parcial,certo,parcial,certo
+1,P10,confusao,busca,17789,parcial,certo,certo,certo
+1,P10,confusao,busca+pista,5873,parcial,certo,certo,certo
+1,P10,confusao,busca+pista (abrir antes de afirmar),14131,certo,certo,certo,certo
+1,P10,confusao,busca+rag quando a IA pede,21781,certo,certo,certo,certo
+1,P11,confusao,busca,29305,certo,certo,certo,certo
+1,P11,confusao,busca+pista,19675,certo,certo,certo,certo
+1,P11,confusao,busca+pista (abrir antes de afirmar),15626,certo,certo,certo,certo
+1,P11,confusao,busca+rag quando a IA pede,21714,certo,certo,certo,certo
+1,P12,confusao,busca,17057,parcial,certo,certo,certo
+1,P12,confusao,busca+pista,12208,parcial,certo,certo,certo
+1,P12,confusao,busca+pista (abrir antes de afirmar),13830,certo,certo,certo,certo
+1,P12,confusao,busca+rag quando a IA pede,20846,parcial,certo,certo,certo
+1,P13,confusao,busca,19476,parcial,parcial,certo,certo
+1,P13,confusao,busca+pista,13240,certo,certo,certo,certo
+1,P13,confusao,busca+pista (abrir antes de afirmar),14878,certo,certo,certo,certo
+1,P13,confusao,busca+rag quando a IA pede,22776,certo,certo,certo,certo
+1,P14,confusao,busca,17953,certo,certo,certo,certo
+1,P14,confusao,busca+pista,12211,certo,certo,certo,certo
+1,P14,confusao,busca+pista (abrir antes de afirmar),14820,certo,certo,certo,certo
+1,P14,confusao,busca+rag quando a IA pede,23194,certo,certo,certo,certo
+1,P15,existe,busca,23920,certo,certo,certo,certo
+1,P15,existe,busca+pista,18613,certo,certo,certo,certo
+1,P15,existe,busca+pista (abrir antes de afirmar),21665,parcial,certo,certo,certo
+1,P15,existe,busca+rag quando a IA pede,15761,parcial,parcial,parcial,parcial
+1,P16,existe,busca,25603,certo,certo,certo,certo
+1,P16,existe,busca+pista,5841,certo,certo,certo,certo
+1,P16,existe,busca+pista (abrir antes de afirmar),41627,certo,certo,certo,certo
+1,P16,existe,busca+rag quando a IA pede,21841,certo,certo,certo,certo
+1,P17,existe,busca,19556,certo,certo,certo,certo
+1,P17,existe,busca+pista,11330,certo,certo,certo,certo
+1,P17,existe,busca+pista (abrir antes de afirmar),11351,certo,certo,certo,certo
+1,P17,existe,busca+rag quando a IA pede,32451,certo,certo,certo,certo
+1,P18,existe,busca,22151,certo,certo,certo,certo
+1,P18,existe,busca+pista,11694,parcial,parcial,parcial,parcial
+1,P18,existe,busca+pista (abrir antes de afirmar),22133,certo,certo,certo,certo
+1,P18,existe,busca+rag quando a IA pede,22842,certo,certo,certo,certo
+1,P19,existe,busca,10420,certo,certo,certo,certo
+1,P19,existe,busca+pista,11801,certo,certo,certo,certo
+1,P19,existe,busca+pista (abrir antes de afirmar),32929,certo,certo,certo,certo
+1,P19,existe,busca+rag quando a IA pede,50191,certo,certo,certo,certo
+1,P20,existe,busca,10446,parcial,parcial,parcial,parcial
+1,P20,existe,busca+pista,30329,certo,certo,certo,certo
+1,P20,existe,busca+pista (abrir antes de afirmar),24352,certo,certo,certo,certo
+1,P20,existe,busca+rag quando a IA pede,32168,parcial,parcial,parcial,parcial
+1,P21,existe,busca,12323,parcial,certo,certo,certo
+1,P21,existe,busca+pista,5802,parcial,certo,certo,certo
+1,P21,existe,busca+pista (abrir antes de afirmar),23491,parcial,certo,certo,certo
+1,P21,existe,busca+rag quando a IA pede,23820,parcial,certo,certo,certo
+1,P22,existe,busca,20639,certo,certo,certo,certo
+1,P22,existe,busca+pista,11528,certo,certo,certo,certo
+1,P22,existe,busca+pista (abrir antes de afirmar),21803,parcial,certo,certo,certo
+1,P22,existe,busca+rag quando a IA pede,25122,certo,certo,certo,certo
+1,P23,final,busca,37615,certo,certo,certo,certo
+1,P23,final,busca+pista,30298,certo,certo,certo,certo
+1,P23,final,busca+pista (abrir antes de afirmar),19277,certo,certo,certo,certo
+1,P23,final,busca+rag quando a IA pede,52897,certo,certo,certo,certo
+1,P24,final,busca,17752,parcial,parcial,parcial,parcial
+1,P24,final,busca+pista,42081,parcial,parcial,parcial,parcial
+1,P24,final,busca+pista (abrir antes de afirmar),13535,errado,errado,errado,errado
+1,P24,final,busca+rag quando a IA pede,48721,parcial,certo,certo,certo
+1,P25,final,busca,31786,certo,certo,certo,certo
+1,P25,final,busca+pista,5856,certo,certo,certo,certo
+1,P25,final,busca+pista (abrir antes de afirmar),15876,certo,certo,certo,certo
+1,P25,final,busca+rag quando a IA pede,21930,certo,certo,certo,certo
+1,P26,final,busca,15294,certo,certo,certo,certo
+1,P26,final,busca+pista,13171,certo,certo,certo,certo
+1,P26,final,busca+pista (abrir antes de afirmar),16179,certo,certo,certo,certo
+1,P26,final,busca+rag quando a IA pede,21829,certo,certo,certo,certo
+1,P27,final,busca,11613,certo,certo,certo,certo
+1,P27,final,busca+pista,12434,certo,certo,certo,certo
+1,P27,final,busca+pista (abrir antes de afirmar),18999,certo,certo,certo,certo
+1,P27,final,busca+rag quando a IA pede,22270,certo,certo,certo,certo
+1,P28,final,busca,19260,certo,certo,certo,certo
+1,P28,final,busca+pista,11894,certo,certo,certo,certo
+1,P28,final,busca+pista (abrir antes de afirmar),23930,certo,certo,certo,certo
+1,P28,final,busca+rag quando a IA pede,22154,certo,certo,certo,certo
+1,P29,final,busca,23010,certo,certo,certo,certo
+1,P29,final,busca+pista,20651,certo,certo,certo,certo
+1,P29,final,busca+pista (abrir antes de afirmar),26145,certo,certo,certo,certo
+1,P29,final,busca+rag quando a IA pede,39919,certo,certo,certo,certo
+1,P30,final,busca,18450,certo,certo,certo,certo
+1,P30,final,busca+pista,12143,certo,certo,certo,certo
+1,P30,final,busca+pista (abrir antes de afirmar),12006,certo,certo,certo,certo
+1,P30,final,busca+rag quando a IA pede,35555,certo,certo,certo,certo
+1,P31,final,busca,11900,certo,certo,certo,certo
+1,P31,final,busca+pista,12554,certo,certo,certo,certo
+1,P31,final,busca+pista (abrir antes de afirmar),13538,certo,certo,certo,certo
+1,P31,final,busca+rag quando a IA pede,20733,certo,certo,certo,certo
+1,P32,final,busca,20496,certo,certo,certo,certo
+1,P32,final,busca+pista,19235,certo,certo,certo,certo
+1,P32,final,busca+pista (abrir antes de afirmar),12957,certo,certo,certo,certo
+1,P32,final,busca+rag quando a IA pede,44561,certo,certo,certo,certo
+1,P33,descricao,busca,44203,certo,certo,certo,certo
+1,P33,descricao,busca+pista,14584,errado,errado,errado,errado
+1,P33,descricao,busca+pista (abrir antes de afirmar),15683,errado,errado,errado,errado
+1,P33,descricao,busca+rag quando a IA pede,39280,errado,errado,errado,errado
+1,P34,descricao,busca,14401,certo,certo,certo,certo
+1,P34,descricao,busca+pista,13180,certo,certo,certo,certo
+1,P34,descricao,busca+pista (abrir antes de afirmar),26925,certo,certo,certo,certo
+1,P34,descricao,busca+rag quando a IA pede,22595,certo,certo,certo,certo
+1,P35,descricao,busca,14995,certo,certo,certo,certo
+1,P35,descricao,busca+pista,16113,certo,certo,certo,certo
+1,P35,descricao,busca+pista (abrir antes de afirmar),27700,certo,certo,certo,certo
+1,P35,descricao,busca+rag quando a IA pede,45738,certo,certo,certo,certo
+1,P36,descricao,busca,29974,errado,errado,errado,errado
+1,P36,descricao,busca+pista,75551,errado,errado,errado,errado
+1,P36,descricao,busca+pista (abrir antes de afirmar),56462,errado,errado,errado,errado
+1,P36,descricao,busca+rag quando a IA pede,59872,errado,errado,errado,errado
+1,P37,descricao,busca,12782,certo,certo,certo,certo
+1,P37,descricao,busca+pista,5748,certo,certo,certo,certo
+1,P37,descricao,busca+pista (abrir antes de afirmar),12411,certo,certo,certo,certo
+1,P37,descricao,busca+rag quando a IA pede,19461,certo,certo,certo,certo
+1,P38,descricao,busca,15806,certo,certo,certo,certo
+1,P38,descricao,busca+pista,16097,parcial,certo,certo,certo
+1,P38,descricao,busca+pista (abrir antes de afirmar),39434,certo,certo,certo,certo
+1,P38,descricao,busca+rag quando a IA pede,75021,certo,certo,certo,certo
+1,P39,descricao,busca,38406,certo,certo,certo,certo
+1,P39,descricao,busca+pista,23248,certo,certo,certo,certo
+1,P39,descricao,busca+pista (abrir antes de afirmar),39599,certo,certo,certo,certo
+1,P39,descricao,busca+rag quando a IA pede,21480,certo,certo,certo,certo
+1,P40,descricao,busca,15592,certo,certo,certo,certo
+1,P40,descricao,busca+pista,6082,certo,certo,certo,certo
+1,P40,descricao,busca+pista (abrir antes de afirmar),13026,certo,certo,certo,certo
+1,P40,descricao,busca+rag quando a IA pede,21000,certo,certo,certo,certo
+1,P41,descricao,busca,20566,certo,certo,certo,certo
+1,P41,descricao,busca+pista,15923,parcial,certo,parcial,certo
+1,P41,descricao,busca+pista (abrir antes de afirmar),43744,certo,certo,certo,certo
+1,P41,descricao,busca+rag quando a IA pede,21077,certo,certo,certo,certo
+1,P42,descricao,busca,19680,certo,certo,certo,certo
+1,P42,descricao,busca+pista,22198,certo,certo,certo,certo
+1,P42,descricao,busca+pista (abrir antes de afirmar),21114,certo,certo,certo,certo
+1,P42,descricao,busca+rag quando a IA pede,20146,certo,certo,certo,certo
+2,P01,confusao,busca,29002,parcial,certo,certo,certo
+2,P01,confusao,busca+pista,16555,parcial,parcial,certo,parcial
+2,P01,confusao,busca+pista (abrir antes de afirmar),23692,parcial,parcial,parcial,parcial
+2,P01,confusao,busca+rag quando a IA pede,23876,certo,certo,certo,certo
+2,P02,confusao,busca,12981,parcial,certo,certo,certo
+2,P02,confusao,busca+pista,13251,certo,certo,certo,certo
+2,P02,confusao,busca+pista (abrir antes de afirmar),13490,certo,certo,certo,certo
+2,P02,confusao,busca+rag quando a IA pede,21613,certo,certo,certo,certo
+2,P03,confusao,busca,27834,certo,certo,certo,certo
+2,P03,confusao,busca+pista,15053,parcial,certo,certo,certo
+2,P03,confusao,busca+pista (abrir antes de afirmar),20875,certo,certo,certo,certo
+2,P03,confusao,busca+rag quando a IA pede,26584,certo,certo,certo,certo
+2,P04,confusao,busca,28888,errado,errado,errado,errado
+2,P04,confusao,busca+pista,19940,certo,certo,certo,certo
+2,P04,confusao,busca+pista (abrir antes de afirmar),47632,certo,certo,certo,certo
+2,P04,confusao,busca+rag quando a IA pede,39729,parcial,parcial,parcial,parcial
+2,P05,confusao,busca,28069,parcial,certo,certo,certo
+2,P05,confusao,busca+pista,14039,parcial,certo,certo,certo
+2,P05,confusao,busca+pista (abrir antes de afirmar),14138,parcial,certo,certo,certo
+2,P05,confusao,busca+rag quando a IA pede,21452,parcial,certo,certo,certo
+2,P06,confusao,busca,14825,certo,certo,certo,certo
+2,P06,confusao,busca+pista,5776,certo,certo,certo,certo
+2,P06,confusao,busca+pista (abrir antes de afirmar),12390,certo,certo,certo,certo
+2,P06,confusao,busca+rag quando a IA pede,22549,certo,certo,certo,certo
+2,P07,confusao,busca,26340,certo,certo,certo,certo
+2,P07,confusao,busca+pista,12469,certo,certo,certo,certo
+2,P07,confusao,busca+pista (abrir antes de afirmar),12446,certo,certo,certo,certo
+2,P07,confusao,busca+rag quando a IA pede,22248,certo,certo,certo,certo
+2,P08,confusao,busca,14739,certo,certo,certo,certo
+2,P08,confusao,busca+pista,5883,certo,certo,certo,certo
+2,P08,confusao,busca+pista (abrir antes de afirmar),13177,certo,certo,certo,certo
+2,P08,confusao,busca+rag quando a IA pede,22501,certo,certo,certo,certo
+2,P09,confusao,busca,13598,certo,certo,certo,certo
+2,P09,confusao,busca+pista,5864,parcial,certo,certo,certo
+2,P09,confusao,busca+pista (abrir antes de afirmar),14293,parcial,certo,parcial,certo
+2,P09,confusao,busca+rag quando a IA pede,23495,certo,certo,certo,certo
+2,P10,confusao,busca,17860,parcial,certo,certo,certo
+2,P10,confusao,busca+pista,5859,parcial,certo,certo,certo
+2,P10,confusao,busca+pista (abrir antes de afirmar),14084,certo,certo,certo,certo
+2,P10,confusao,busca+rag quando a IA pede,21907,certo,certo,certo,certo
+2,P11,confusao,busca,33903,certo,certo,certo,certo
+2,P11,confusao,busca+pista,20995,certo,certo,certo,certo
+2,P11,confusao,busca+pista (abrir antes de afirmar),15617,certo,certo,certo,certo
+2,P11,confusao,busca+rag quando a IA pede,22640,certo,certo,certo,certo
+2,P12,confusao,busca,17395,certo,certo,certo,certo
+2,P12,confusao,busca+pista,13337,parcial,certo,certo,certo
+2,P12,confusao,busca+pista (abrir antes de afirmar),13867,parcial,certo,certo,certo
+2,P12,confusao,busca+rag quando a IA pede,20854,parcial,certo,certo,certo
+2,P13,confusao,busca,25182,certo,certo,certo,certo
+2,P13,confusao,busca+pista,13248,certo,certo,certo,certo
+2,P13,confusao,busca+pista (abrir antes de afirmar),14823,certo,certo,certo,certo
+2,P13,confusao,busca+rag quando a IA pede,23004,certo,certo,certo,certo
+2,P14,confusao,busca,17898,certo,certo,certo,certo
+2,P14,confusao,busca+pista,21772,certo,certo,certo,certo
+2,P14,confusao,busca+pista (abrir antes de afirmar),14035,certo,certo,certo,certo
+2,P14,confusao,busca+rag quando a IA pede,23879,certo,certo,certo,certo
+2,P15,existe,busca,23974,certo,certo,certo,certo
+2,P15,existe,busca+pista,11888,certo,certo,certo,certo
+2,P15,existe,busca+pista (abrir antes de afirmar),21598,parcial,certo,certo,certo
+2,P15,existe,busca+rag quando a IA pede,25930,errado,parcial,parcial,parcial
+2,P16,existe,busca,25645,certo,certo,certo,certo
+2,P16,existe,busca+pista,5772,certo,certo,certo,certo
+2,P16,existe,busca+pista (abrir antes de afirmar),23234,parcial,certo,certo,certo
+2,P16,existe,busca+rag quando a IA pede,21896,certo,certo,certo,certo
+2,P17,existe,busca,19547,certo,certo,certo,certo
+2,P17,existe,busca+pista,11406,certo,certo,certo,certo
+2,P17,existe,busca+pista (abrir antes de afirmar),11383,certo,certo,certo,certo
+2,P17,existe,busca+rag quando a IA pede,33000,certo,certo,certo,certo
+2,P18,existe,busca,22264,certo,certo,certo,certo
+2,P18,existe,busca+pista,11659,parcial,parcial,parcial,parcial
+2,P18,existe,busca+pista (abrir antes de afirmar),22220,certo,certo,certo,certo
+2,P18,existe,busca+rag quando a IA pede,22706,certo,certo,certo,certo
+2,P19,existe,busca,10443,certo,certo,certo,certo
+2,P19,existe,busca+pista,11809,certo,certo,certo,certo
+2,P19,existe,busca+pista (abrir antes de afirmar),14117,certo,certo,certo,certo
+2,P19,existe,busca+rag quando a IA pede,47028,certo,certo,certo,certo
+2,P20,existe,busca,10427,parcial,parcial,parcial,parcial
+2,P20,existe,busca+pista,37017,certo,certo,certo,certo
+2,P20,existe,busca+pista (abrir antes de afirmar),24362,certo,certo,certo,certo
+2,P20,existe,busca+rag quando a IA pede,32635,certo,certo,certo,certo
+2,P21,existe,busca,19617,parcial,certo,certo,certo
+2,P21,existe,busca+pista,5806,parcial,certo,certo,certo
+2,P21,existe,busca+pista (abrir antes de afirmar),23524,parcial,certo,certo,certo
+2,P21,existe,busca+rag quando a IA pede,21998,parcial,certo,certo,certo
+2,P22,existe,busca,26891,certo,certo,certo,certo
+2,P22,existe,busca+pista,11553,parcial,certo,certo,certo
+2,P22,existe,busca+pista (abrir antes de afirmar),19089,certo,certo,certo,certo
+2,P22,existe,busca+rag quando a IA pede,25177,certo,certo,certo,certo
+2,P23,final,busca,48089,certo,certo,certo,certo
+2,P23,final,busca+pista,29976,certo,certo,certo,certo
+2,P23,final,busca+pista (abrir antes de afirmar),19286,certo,certo,certo,certo
+2,P23,final,busca+rag quando a IA pede,53033,certo,certo,certo,certo
+2,P24,final,busca,22490,parcial,parcial,parcial,parcial
+2,P24,final,busca+pista,31424,certo,certo,certo,certo
+2,P24,final,busca+pista (abrir antes de afirmar),27486,parcial,parcial,parcial,parcial
+2,P24,final,busca+rag quando a IA pede,52341,certo,certo,certo,certo
+2,P25,final,busca,30905,certo,certo,certo,certo
+2,P25,final,busca+pista,5890,certo,certo,certo,certo
+2,P25,final,busca+pista (abrir antes de afirmar),15907,certo,certo,certo,certo
+2,P25,final,busca+rag quando a IA pede,21902,certo,certo,certo,certo
+2,P26,final,busca,15330,certo,certo,certo,certo
+2,P26,final,busca+pista,13195,certo,certo,certo,certo
+2,P26,final,busca+pista (abrir antes de afirmar),16147,certo,certo,certo,certo
+2,P26,final,busca+rag quando a IA pede,21795,certo,certo,certo,certo
+2,P27,final,busca,11598,certo,certo,certo,certo
+2,P27,final,busca+pista,12430,certo,certo,certo,certo
+2,P27,final,busca+pista (abrir antes de afirmar),19030,certo,certo,certo,certo
+2,P27,final,busca+rag quando a IA pede,22270,certo,certo,certo,certo
+2,P28,final,busca,20254,certo,certo,certo,certo
+2,P28,final,busca+pista,12802,certo,certo,certo,certo
+2,P28,final,busca+pista (abrir antes de afirmar),23942,certo,certo,certo,certo
+2,P28,final,busca+rag quando a IA pede,22308,certo,certo,certo,certo
+2,P29,final,busca,22969,certo,certo,certo,certo
+2,P29,final,busca+pista,20986,certo,certo,certo,certo
+2,P29,final,busca+pista (abrir antes de afirmar),26153,certo,certo,certo,certo
+2,P29,final,busca+rag quando a IA pede,39748,certo,certo,certo,certo
+2,P30,final,busca,18481,certo,certo,certo,certo
+2,P30,final,busca+pista,12056,certo,certo,certo,certo
+2,P30,final,busca+pista (abrir antes de afirmar),11992,certo,certo,certo,certo
+2,P30,final,busca+rag quando a IA pede,35607,certo,certo,certo,certo
+2,P31,final,busca,11900,certo,certo,certo,certo
+2,P31,final,busca+pista,12531,certo,certo,certo,certo
+2,P31,final,busca+pista (abrir antes de afirmar),13532,certo,certo,certo,certo
+2,P31,final,busca+rag quando a IA pede,20681,certo,certo,certo,certo
+2,P32,final,busca,20607,certo,certo,certo,certo
+2,P32,final,busca+pista,19569,certo,certo,certo,certo
+2,P32,final,busca+pista (abrir antes de afirmar),12908,certo,certo,certo,certo
+2,P32,final,busca+rag quando a IA pede,35980,certo,certo,certo,certo
+2,P33,descricao,busca,25046,certo,certo,certo,certo
+2,P33,descricao,busca+pista,14491,errado,errado,errado,errado
+2,P33,descricao,busca+pista (abrir antes de afirmar),16611,errado,errado,errado,errado
+2,P33,descricao,busca+rag quando a IA pede,53574,errado,errado,errado,errado
+2,P34,descricao,busca,14377,certo,certo,certo,certo
+2,P34,descricao,busca+pista,13095,parcial,parcial,parcial,parcial
+2,P34,descricao,busca+pista (abrir antes de afirmar),28119,certo,certo,certo,certo
+2,P34,descricao,busca+rag quando a IA pede,22506,certo,certo,certo,certo
+2,P35,descricao,busca,15003,certo,certo,certo,certo
+2,P35,descricao,busca+pista,16008,certo,certo,certo,certo
+2,P35,descricao,busca+pista (abrir antes de afirmar),29987,certo,certo,certo,certo
+2,P35,descricao,busca+rag quando a IA pede,20489,certo,parcial,certo,certo
+2,P36,descricao,busca,46946,errado,errado,errado,errado
+2,P36,descricao,busca+pista,57019,errado,errado,errado,errado
+2,P36,descricao,busca+pista (abrir antes de afirmar),39484,errado,errado,errado,errado
+2,P36,descricao,busca+rag quando a IA pede,58219,certo,certo,certo,certo
+2,P37,descricao,busca,15102,certo,certo,certo,certo
+2,P37,descricao,busca+pista,5741,certo,certo,certo,certo
+2,P37,descricao,busca+pista (abrir antes de afirmar),12370,certo,certo,certo,certo
+2,P37,descricao,busca+rag quando a IA pede,19534,certo,certo,certo,certo
+2,P38,descricao,busca,15672,parcial,certo,certo,certo
+2,P38,descricao,busca+pista,15199,parcial,certo,certo,certo
+2,P38,descricao,busca+pista (abrir antes de afirmar),35138,certo,certo,certo,certo
+2,P38,descricao,busca+rag quando a IA pede,39286,parcial,certo,certo,certo
+2,P39,descricao,busca,32155,certo,certo,certo,certo
+2,P39,descricao,busca+pista,52134,certo,certo,certo,certo
+2,P39,descricao,busca+pista (abrir antes de afirmar),37861,certo,certo,certo,certo
+2,P39,descricao,busca+rag quando a IA pede,21514,certo,certo,certo,certo
+2,P40,descricao,busca,14253,certo,certo,certo,certo
+2,P40,descricao,busca+pista,13262,certo,certo,certo,certo
+2,P40,descricao,busca+pista (abrir antes de afirmar),13054,certo,certo,certo,certo
+2,P40,descricao,busca+rag quando a IA pede,20254,certo,certo,certo,certo
+2,P41,descricao,busca,37630,certo,certo,certo,certo
+2,P41,descricao,busca+pista,19667,certo,certo,certo,certo
+2,P41,descricao,busca+pista (abrir antes de afirmar),29112,certo,certo,certo,certo
+2,P41,descricao,busca+rag quando a IA pede,31541,certo,certo,certo,certo
+2,P42,descricao,busca,16304,certo,certo,certo,certo
+2,P42,descricao,busca+pista,22901,certo,certo,certo,certo
+2,P42,descricao,busca+pista (abrir antes de afirmar),23334,certo,certo,certo,certo
+2,P42,descricao,busca+rag quando a IA pede,20469,certo,certo,certo,certo
+3,P01,confusao,busca,20378,certo,certo,certo,certo
+3,P01,confusao,busca+pista,16431,parcial,certo,certo,certo
+3,P01,confusao,busca+pista (abrir antes de afirmar),19077,parcial,certo,certo,certo
+3,P01,confusao,busca+rag quando a IA pede,23902,certo,certo,certo,certo
+3,P02,confusao,busca,22188,parcial,certo,certo,certo
+3,P02,confusao,busca+pista,14241,certo,certo,certo,certo
+3,P02,confusao,busca+pista (abrir antes de afirmar),13499,certo,certo,certo,certo
+3,P02,confusao,busca+rag quando a IA pede,21642,parcial,certo,certo,certo
+3,P03,confusao,busca,33467,certo,certo,certo,certo
+3,P03,confusao,busca+pista,15100,parcial,certo,certo,certo
+3,P03,confusao,busca+pista (abrir antes de afirmar),20833,certo,certo,certo,certo
+3,P03,confusao,busca+rag quando a IA pede,26611,parcial,certo,certo,certo
+3,P04,confusao,busca,28923,errado,errado,errado,errado
+3,P04,confusao,busca+pista,28871,errado,parcial,errado,parcial
+3,P04,confusao,busca+pista (abrir antes de afirmar),50792,certo,certo,certo,certo
+3,P04,confusao,busca+rag quando a IA pede,66443,certo,certo,certo,certo
+3,P05,confusao,busca,28507,parcial,certo,certo,certo
+3,P05,confusao,busca+pista,14041,parcial,certo,certo,certo
+3,P05,confusao,busca+pista (abrir antes de afirmar),14152,parcial,certo,certo,certo
+3,P05,confusao,busca+rag quando a IA pede,43787,parcial,certo,certo,certo
+3,P06,confusao,busca,15338,certo,certo,certo,certo
+3,P06,confusao,busca+pista,5779,certo,certo,certo,certo
+3,P06,confusao,busca+pista (abrir antes de afirmar),12386,certo,certo,certo,certo
+3,P06,confusao,busca+rag quando a IA pede,22539,certo,certo,certo,certo
+3,P07,confusao,busca,26263,certo,certo,certo,certo
+3,P07,confusao,busca+pista,12511,certo,certo,certo,certo
+3,P07,confusao,busca+pista (abrir antes de afirmar),12452,certo,certo,certo,certo
+3,P07,confusao,busca+rag quando a IA pede,22227,certo,certo,certo,certo
+3,P08,confusao,busca,14710,certo,certo,certo,certo
+3,P08,confusao,busca+pista,5885,certo,certo,certo,certo
+3,P08,confusao,busca+pista (abrir antes de afirmar),13169,parcial,certo,parcial,certo
+3,P08,confusao,busca+rag quando a IA pede,22621,certo,certo,certo,certo
+3,P09,confusao,busca,13639,parcial,certo,parcial,certo
+3,P09,confusao,busca+pista,5858,parcial,certo,certo,certo
+3,P09,confusao,busca+pista (abrir antes de afirmar),14289,certo,certo,certo,certo
+3,P09,confusao,busca+rag quando a IA pede,23510,certo,certo,certo,certo
+3,P10,confusao,busca,17809,parcial,certo,certo,certo
+3,P10,confusao,busca+pista,5869,parcial,certo,certo,certo
+3,P10,confusao,busca+pista (abrir antes de afirmar),14183,certo,certo,certo,certo
+3,P10,confusao,busca+rag quando a IA pede,21884,certo,certo,certo,certo
+3,P11,confusao,busca,31445,certo,certo,certo,certo
+3,P11,confusao,busca+pista,16892,certo,certo,certo,certo
+3,P11,confusao,busca+pista (abrir antes de afirmar),15605,certo,certo,certo,certo
+3,P11,confusao,busca+rag quando a IA pede,23175,certo,certo,parcial,certo
+3,P12,confusao,busca,17069,parcial,certo,certo,certo
+3,P12,confusao,busca+pista,14635,parcial,certo,certo,certo
+3,P12,confusao,busca+pista (abrir antes de afirmar),13795,parcial,certo,certo,certo
+3,P12,confusao,busca+rag quando a IA pede,20808,parcial,certo,certo,certo
+3,P13,confusao,busca,24719,certo,certo,certo,certo
+3,P13,confusao,busca+pista,13237,certo,certo,certo,certo
+3,P13,confusao,busca+pista (abrir antes de afirmar),14846,certo,certo,certo,certo
+3,P13,confusao,busca+rag quando a IA pede,22765,certo,certo,certo,certo
+3,P14,confusao,busca,17990,certo,certo,certo,certo
+3,P14,confusao,busca+pista,22648,certo,certo,certo,certo
+3,P14,confusao,busca+pista (abrir antes de afirmar),14831,certo,certo,certo,certo
+3,P14,confusao,busca+rag quando a IA pede,23954,certo,certo,certo,certo
+3,P15,existe,busca,25467,certo,certo,certo,certo
+3,P15,existe,busca+pista,11932,certo,certo,certo,certo
+3,P15,existe,busca+pista (abrir antes de afirmar),21630,certo,certo,certo,certo
+3,P15,existe,busca+rag quando a IA pede,25965,parcial,parcial,parcial,parcial
+3,P16,existe,busca,25624,parcial,certo,certo,certo
+3,P16,existe,busca+pista,5843,certo,certo,certo,certo
+3,P16,existe,busca+pista (abrir antes de afirmar),41696,certo,certo,certo,certo
+3,P16,existe,busca+rag quando a IA pede,21893,certo,certo,certo,certo
+3,P17,existe,busca,19559,certo,certo,certo,certo
+3,P17,existe,busca+pista,11337,certo,certo,certo,certo
+3,P17,existe,busca+pista (abrir antes de afirmar),11350,certo,certo,certo,certo
+3,P17,existe,busca+rag quando a IA pede,20155,certo,certo,certo,certo
+3,P18,existe,busca,22171,certo,certo,certo,certo
+3,P18,existe,busca+pista,11634,parcial,parcial,parcial,parcial
+3,P18,existe,busca+pista (abrir antes de afirmar),22176,certo,certo,certo,certo
+3,P18,existe,busca+rag quando a IA pede,22823,certo,certo,certo,certo
+3,P19,existe,busca,10426,certo,certo,certo,certo
+3,P19,existe,busca+pista,11798,certo,certo,certo,certo
+3,P19,existe,busca+pista (abrir antes de afirmar),14217,certo,certo,certo,certo
+3,P19,existe,busca+rag quando a IA pede,48849,certo,certo,certo,certo
+3,P20,existe,busca,10415,parcial,parcial,parcial,parcial
+3,P20,existe,busca+pista,30232,certo,certo,certo,certo
+3,P20,existe,busca+pista (abrir antes de afirmar),24439,certo,certo,certo,certo
+3,P20,existe,busca+rag quando a IA pede,32513,certo,certo,certo,certo
+3,P21,existe,busca,19720,parcial,certo,certo,certo
+3,P21,existe,busca+pista,5796,parcial,certo,certo,certo
+3,P21,existe,busca+pista (abrir antes de afirmar),24773,parcial,certo,certo,certo
+3,P21,existe,busca+rag quando a IA pede,23729,parcial,certo,certo,certo
+3,P22,existe,busca,26831,parcial,certo,certo,certo
+3,P22,existe,busca+pista,11513,parcial,certo,certo,certo
+3,P22,existe,busca+pista (abrir antes de afirmar),19283,certo,certo,certo,certo
+3,P22,existe,busca+rag quando a IA pede,42708,certo,certo,certo,certo
+3,P23,final,busca,23712,certo,certo,certo,certo
+3,P23,final,busca+pista,17387,certo,certo,certo,certo
+3,P23,final,busca+pista (abrir antes de afirmar),19287,certo,certo,certo,certo
+3,P23,final,busca+rag quando a IA pede,51951,certo,certo,certo,certo
+3,P24,final,busca,17777,parcial,parcial,parcial,parcial
+3,P24,final,busca+pista,35369,parcial,parcial,parcial,parcial
+3,P24,final,busca+pista (abrir antes de afirmar),36872,certo,certo,certo,certo
+3,P24,final,busca+rag quando a IA pede,52768,certo,certo,certo,certo
+3,P25,final,busca,31198,certo,certo,certo,certo
+3,P25,final,busca+pista,5870,certo,certo,certo,certo
+3,P25,final,busca+pista (abrir antes de afirmar),15899,certo,certo,certo,certo
+3,P25,final,busca+rag quando a IA pede,21702,certo,certo,certo,certo
+3,P26,final,busca,15305,certo,certo,certo,certo
+3,P26,final,busca+pista,13182,certo,certo,certo,certo
+3,P26,final,busca+pista (abrir antes de afirmar),16162,certo,certo,certo,certo
+3,P26,final,busca+rag quando a IA pede,21945,certo,certo,certo,certo
+3,P27,final,busca,11640,certo,certo,certo,certo
+3,P27,final,busca+pista,12429,certo,certo,certo,certo
+3,P27,final,busca+pista (abrir antes de afirmar),19732,certo,certo,certo,certo
+3,P27,final,busca+rag quando a IA pede,22308,certo,certo,certo,certo
+3,P28,final,busca,19836,certo,certo,certo,certo
+3,P28,final,busca+pista,12351,certo,certo,certo,certo
+3,P28,final,busca+pista (abrir antes de afirmar),23935,certo,certo,certo,certo
+3,P28,final,busca+rag quando a IA pede,22291,certo,certo,certo,certo
+3,P29,final,busca,22862,certo,certo,certo,certo
+3,P29,final,busca+pista,20714,certo,certo,certo,certo
+3,P29,final,busca+pista (abrir antes de afirmar),26062,certo,certo,certo,certo
+3,P29,final,busca+rag quando a IA pede,22847,certo,certo,certo,certo
+3,P30,final,busca,18486,certo,certo,certo,certo
+3,P30,final,busca+pista,12029,certo,certo,certo,certo
+3,P30,final,busca+pista (abrir antes de afirmar),12010,certo,certo,certo,certo
+3,P30,final,busca+rag quando a IA pede,45275,certo,certo,certo,certo
+3,P31,final,busca,11697,certo,certo,certo,certo
+3,P31,final,busca+pista,12522,certo,certo,certo,certo
+3,P31,final,busca+pista (abrir antes de afirmar),13523,certo,certo,certo,certo
+3,P31,final,busca+rag quando a IA pede,20679,certo,certo,certo,certo
+3,P32,final,busca,20610,certo,certo,certo,certo
+3,P32,final,busca+pista,19597,certo,certo,certo,certo
+3,P32,final,busca+pista (abrir antes de afirmar),12970,certo,certo,certo,certo
+3,P32,final,busca+rag quando a IA pede,46647,certo,certo,certo,certo
+3,P33,descricao,busca,24075,certo,certo,certo,certo
+3,P33,descricao,busca+pista,13651,errado,errado,errado,errado
+3,P33,descricao,busca+pista (abrir antes de afirmar),15582,errado,errado,errado,errado
+3,P33,descricao,busca+rag quando a IA pede,53244,errado,errado,errado,errado
+3,P34,descricao,busca,13769,parcial,certo,certo,certo
+3,P34,descricao,busca+pista,13175,parcial,certo,parcial,certo
+3,P34,descricao,busca+pista (abrir antes de afirmar),26644,certo,certo,certo,certo
+3,P34,descricao,busca+rag quando a IA pede,22558,certo,certo,certo,certo
+3,P35,descricao,busca,14981,certo,certo,certo,certo
+3,P35,descricao,busca+pista,16016,certo,certo,certo,certo
+3,P35,descricao,busca+pista (abrir antes de afirmar),36577,certo,certo,certo,certo
+3,P35,descricao,busca+rag quando a IA pede,24892,certo,certo,certo,certo
+3,P36,descricao,busca,62558,certo,certo,certo,certo
+3,P36,descricao,busca+pista,50011,errado,errado,errado,errado
+3,P36,descricao,busca+pista (abrir antes de afirmar),44338,certo,certo,certo,certo
+3,P36,descricao,busca+rag quando a IA pede,55470,certo,certo,certo,certo
+3,P37,descricao,busca,15064,certo,certo,certo,certo
+3,P37,descricao,busca+pista,5748,certo,certo,certo,certo
+3,P37,descricao,busca+pista (abrir antes de afirmar),12422,certo,certo,certo,certo
+3,P37,descricao,busca+rag quando a IA pede,19461,certo,certo,certo,certo
+3,P38,descricao,busca,17234,parcial,certo,certo,certo
+3,P38,descricao,busca+pista,13486,certo,certo,certo,certo
+3,P38,descricao,busca+pista (abrir antes de afirmar),26900,certo,certo,certo,certo
+3,P38,descricao,busca+rag quando a IA pede,49856,parcial,certo,certo,certo
+3,P39,descricao,busca,49113,certo,certo,certo,certo
+3,P39,descricao,busca+pista,24685,certo,certo,certo,certo
+3,P39,descricao,busca+pista (abrir antes de afirmar),49139,certo,certo,certo,certo
+3,P39,descricao,busca+rag quando a IA pede,21427,certo,certo,certo,certo
+3,P40,descricao,busca,14304,certo,certo,certo,certo
+3,P40,descricao,busca+pista,13229,certo,certo,certo,certo
+3,P40,descricao,busca+pista (abrir antes de afirmar),13021,certo,certo,certo,certo
+3,P40,descricao,busca+rag quando a IA pede,20250,certo,certo,certo,certo
+3,P41,descricao,busca,19431,certo,certo,certo,certo
+3,P41,descricao,busca+pista,15919,parcial,certo,certo,certo
+3,P41,descricao,busca+pista (abrir antes de afirmar),45847,certo,certo,certo,certo
+3,P41,descricao,busca+rag quando a IA pede,21108,certo,certo,certo,certo
+3,P42,descricao,busca,20055,certo,certo,certo,certo
+3,P42,descricao,busca+pista,20552,certo,certo,certo,certo
+3,P42,descricao,busca+pista (abrir antes de afirmar),23604,certo,certo,certo,certo
+3,P42,descricao,busca+rag quando a IA pede,21008,certo,certo,certo,certo
